@@ -1,0 +1,151 @@
+body {
+    margin: 40;
+    font-family: Arial, sans-serif;
+    background-image: url(/lucas-k-wQLAGv4_OYs-unsplash.jpg);
+    background-position: center;
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+
+}
+
+.menu {
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+
+    background-image: url("/utn.png");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 0.3px;
+    height: 400px;
+}
+
+.container {
+
+    width: 85%;
+    margin: auto;
+
+}
+
+.container-box {
+
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    padding: 20px;
+
+}
+
+.encabezado {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+
+.foto {
+
+    width: 140px;
+    height: 140px;
+    border-radius: 0%;
+    border: 3px solid white;
+    object-fit: cover;
+
+}
+
+.encabezado-datos {
+
+    color: white;
+    max-width: 500px;
+
+}
+
+.encabezado-datos p {
+    margin: 5px 0;
+}
+
+main {
+    width: 85%;
+    margin: 40px auto;
+}
+
+section {
+    background: #1e1e29;
+    background: linear-gradient(90deg, rgba(30, 30, 41, 1) 0%, rgba(16, 16, 71, 1) 35%, rgba(0, 212, 255, 1) 100%); 
+    margin-bottom: 20px;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.titulos {
+    color: whitesmoke;
+    text-align: center;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+.contenido {
+    color: white    ;
+    margin-top: 10px;
+}
+
+.contenido p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.contenido h3 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.contenido ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.contenido li {
+    margin-bottom: 5px;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}
+
+.piedepagina {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.redes-sociales a {
+    color: white;
+    margin-left: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.redes-sociales a:hover {
+    transform: scale(1.2);
+}
